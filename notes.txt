@@ -1,0 +1,11 @@
+Steps taken in making this project:
+
+1. Use GPT to get a project overview, and help construct the directory
+
+2. Learn/Set up Fast API
+    - pip install fastapi
+    - pip install "uvicorn[standard]"
+    - Initialized simple py script with read_root get function
+    - Ensure in virtual environment: source .venv/bin/activate
+    - Use this to run main file: uvicorn backend.app.main:app --reload
+    

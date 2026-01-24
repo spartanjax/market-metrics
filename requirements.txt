@@ -1,0 +1,8 @@
+yfinance
+fastapi
+redis
+types-redis
+uvicorn
+pandas
+numpy
+prometheus-client

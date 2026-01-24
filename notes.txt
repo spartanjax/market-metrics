@@ -9,3 +9,9 @@ Steps taken in making this project:
     - Ensure in virtual environment: source .venv/bin/activate
     - Use this to run main file: uvicorn backend.app.main:app --reload
     
+
+3. Rebuild and run the docker
+    - docker compose down
+    - docker compose build --no-cache exporter
+    - docker compose up
+    - docker compose restart exporter - for changes to take place while container is running

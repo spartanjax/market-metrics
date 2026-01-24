@@ -1,0 +1,9 @@
+global:
+  scrape_interval: 5s
+  scrape_timeout: 2s
+
+scrape_configs:
+  - job_name: "ticker_watchlist"
+    static_configs:
+      # IMPORTANT: use the Docker service name, not localhost
+      - targets: ["exporter:9000"]
